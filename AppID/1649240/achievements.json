@@ -1,0 +1,154 @@
+{
+  "AF_Mastery": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "Act1Complete": {
+    "earned": true,
+    "earned_time": 1758512347
+  },
+  "Act2Complete": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "Act3Complete": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "AllTrophies": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "CD_Mastery": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "CI_Mastery": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "CurseActivity": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "DLCEnding": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "DailyChallenge": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "FifthBoss": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "FindLogs": {
+    "earned": true,
+    "earned_time": 1758510509
+  },
+  "FinishAllHouses": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "FinishHospital": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "FinishHouse": {
+    "earned": true,
+    "earned_time": 1758507860
+  },
+  "FinishMural": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "FinishedXenoglyph": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "FirstBoss": {
+    "earned": true,
+    "earned_time": 1758508768
+  },
+  "FirstDeath": {
+    "earned": true,
+    "earned_time": 1758505658
+  },
+  "FirstDeathInTower": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "FirstResurrect": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "FoundXenoglyph": {
+    "earned": true,
+    "earned_time": 1758506861
+  },
+  "FourthBoss": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "IC_Mastery": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "KillWithSuperWeapons": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "MaxAdrenaline": {
+    "earned": true,
+    "earned_time": 1758508508
+  },
+  "MaxHP": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "MaxParasites": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "MaxProficiency": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "OnboardingComplete": {
+    "earned": true,
+    "earned_time": 1758507946
+  },
+  "ReloadCombo": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "SW_Mastery": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "SecondBoss": {
+    "earned": true,
+    "earned_time": 1758511069
+  },
+  "SecretEnding": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "SinglePhaseBoss": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ThirdBoss": {
+    "earned": true,
+    "earned_time": 1758512241
+  },
+  "ThreePhaseBoss": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "UR_Mastery": {
+    "earned": false,
+    "earned_time": 0
+  }
+}
