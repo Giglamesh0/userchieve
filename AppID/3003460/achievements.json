@@ -1,0 +1,50 @@
+{
+  "Succ_Clothes_BlueHeart": {
+    "earned": true,
+    "earned_time": 1780337768
+  },
+  "Succ_Clothes_Flower": {
+    "earned": true,
+    "earned_time": 1780335904
+  },
+  "Succ_Clothes_Grass": {
+    "earned": true,
+    "earned_time": 1760049062
+  },
+  "Succ_Clothes_Magnet": {
+    "earned": true,
+    "earned_time": 1773890093
+  },
+  "Succ_Clothes_Pirate": {
+    "earned": true,
+    "earned_time": 1760100699
+  },
+  "Succ_Level_Level01": {
+    "earned": true,
+    "earned_time": 1760049062
+  },
+  "Succ_Level_Level02": {
+    "earned": true,
+    "earned_time": 1760051371
+  },
+  "Succ_Level_Level03": {
+    "earned": true,
+    "earned_time": 1773890093
+  },
+  "Succ_Weapon_Drill": {
+    "earned": true,
+    "earned_time": 1780335904
+  },
+  "Succ_Weapon_LaserGun": {
+    "earned": true,
+    "earned_time": 1760100699
+  },
+  "Succ_Weapon_Pistol": {
+    "earned": true,
+    "earned_time": 1760049062
+  },
+  "Succ_Weapon_Shotgun": {
+    "earned": true,
+    "earned_time": 1773890093
+  }
+}
