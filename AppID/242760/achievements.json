@@ -1,0 +1,182 @@
+{
+  "ACH_5_STAR_HOTEL": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_BAD_FATHER": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_BE_EXTREMELY_NICE": {
+    "earned": true,
+    "earned_time": 1688950813
+  },
+  "ACH_BE_NICE": {
+    "earned": true,
+    "earned_time": 1688951858
+  },
+  "ACH_BOY_SCOOT": {
+    "earned": true,
+    "earned_time": 1688952881
+  },
+  "ACH_BUILD_GAZEBO": {
+    "earned": true,
+    "earned_time": 1689897683
+  },
+  "ACH_CHOP_BODIES": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_CHOP_TREES_100": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_CHOP_TREES_1000": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_COLLECT_CASSETTES": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_COLLECT_ROBOT": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_CRAFTY": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_DAYS_SURVIVED_1": {
+    "earned": true,
+    "earned_time": 1688950027
+  },
+  "ACH_DAYS_SURVIVED_5": {
+    "earned": true,
+    "earned_time": 1688958473
+  },
+  "ACH_DAYS_WITHOUT_KILLS": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_DRINK_COFFEE": {
+    "earned": true,
+    "earned_time": 1689198324
+  },
+  "ACH_EAT_ALL_MUSHROOMS": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_FIND_PASSENGERS": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_FIRST_RESPONDER": {
+    "earned": true,
+    "earned_time": 1688948917
+  },
+  "ACH_FISH_DYNAMITED": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_GARDENER": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_GROSS_DRINK": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_GROUP_SLEEP": {
+    "earned": true,
+    "earned_time": 1688946538
+  },
+  "ACH_KILL_BUNNY": {
+    "earned": true,
+    "earned_time": 1689898199
+  },
+  "ACH_KILL_CANNIBALS": {
+    "earned": true,
+    "earned_time": 1689118270
+  },
+  "ACH_KILL_DOWNED_ENEMY": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_KILL_SHARK": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_LONG_WALL": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_MAJOR_CANNIBALISM": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_MARATHON_STEPS": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_MEDIC": {
+    "earned": true,
+    "earned_time": 1688958650
+  },
+  "ACH_MINOR_CANNIBALISM": {
+    "earned": true,
+    "earned_time": 1688950206
+  },
+  "ACH_NATUROPATH": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_REPAIR_SHELTER": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_SHOOT_BIRDS": {
+    "earned": true,
+    "earned_time": 1689195140
+  },
+  "ACH_SPELUNKER": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_SPRINKLERS": {
+    "earned": true,
+    "earned_time": 1689197606
+  },
+  "ACH_STEALTH_ARMOR": {
+    "earned": true,
+    "earned_time": 1689898704
+  },
+  "ACH_SURVIVE_THE_FOREST": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_TRAP_FISH": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_TREES_DYNAMITED": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_TROPHY_HUNTER": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_USED_BOMBS": {
+    "earned": true,
+    "earned_time": 1688959759
+  },
+  "ACH_VEGAN": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_VENDING_MACHINES": {
+    "earned": false,
+    "earned_time": 0
+  }
+}
