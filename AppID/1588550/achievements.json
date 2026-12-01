@@ -1,0 +1,42 @@
+{
+  "EagleView": {
+    "earned": true,
+    "earned_time": 1773278835
+  },
+  "FallPitonMinigame": {
+    "earned": true,
+    "earned_time": 1788369393
+  },
+  "FallSurvive": {
+    "earned": true,
+    "earned_time": 1773278650
+  },
+  "Fish": {
+    "earned": true,
+    "earned_time": 1773356239
+  },
+  "JumpOnWall": {
+    "earned": true,
+    "earned_time": 1773281640
+  },
+  "MeetBrokenClimbot": {
+    "earned": true,
+    "earned_time": 1773281947
+  },
+  "MeetMarco": {
+    "earned": true,
+    "earned_time": 1773357446
+  },
+  "OutdoorRest": {
+    "earned": true,
+    "earned_time": 1773279468
+  },
+  "ReachTenzingTop": {
+    "earned": true,
+    "earned_time": 1773280659
+  },
+  "Shower": {
+    "earned": true,
+    "earned_time": 1773357088
+  }
+}
