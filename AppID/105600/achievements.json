@@ -1,0 +1,550 @@
+{
+  "ALL_TOWN_SLIMES": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ARCHAEOLOGIST": {
+    "earned": true,
+    "earned_time": 1686763615
+  },
+  "BALEFUL_HARVEST": {
+    "earned": true,
+    "earned_time": 1735806790
+  },
+  "BEGONE_EVIL": {
+    "earned": true,
+    "earned_time": 1686770100
+  },
+  "BENCHED": {
+    "earned": true,
+    "earned_time": 1686646092
+  },
+  "BIG_BOOTY": {
+    "earned": true,
+    "earned_time": 1687086888
+  },
+  "BLOODBATH": {
+    "earned": true,
+    "earned_time": 1686920332
+  },
+  "BONED": {
+    "earned": true,
+    "earned_time": 1686760726
+  },
+  "BOOK_WORM": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "BOULDER_LORD": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "BUCKETS_OF_BOLTS": {
+    "earned": true,
+    "earned_time": 1687012443
+  },
+  "BULLDOZER": {
+    "earned": true,
+    "earned_time": 1686769163
+  },
+  "CHAMPION_OF_TERRARIA": {
+    "earned": true,
+    "earned_time": 1687127654
+  },
+  "COMPLETELY_AWESOME": {
+    "earned": true,
+    "earned_time": 1687011106
+  },
+  "CONSERVATIONIST": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "DECEIVER_OF_FOOLS": {
+    "earned": true,
+    "earned_time": 1686996576
+  },
+  "DEFEAT_DEERCLOPS": {
+    "earned": true,
+    "earned_time": 1776278283
+  },
+  "DEFEAT_DREADNAUTILUS": {
+    "earned": true,
+    "earned_time": 1734794362
+  },
+  "DEFEAT_EMPRESS_OF_LIGHT": {
+    "earned": true,
+    "earned_time": 1687116980
+  },
+  "DEFEAT_OLD_ONES_ARMY_TIER3": {
+    "earned": true,
+    "earned_time": 1776535690
+  },
+  "DEFEAT_QUEEN_SLIME": {
+    "earned": true,
+    "earned_time": 1686916351
+  },
+  "DIE_TO_DEAD_MANS_CHEST": {
+    "earned": true,
+    "earned_time": 1720967311
+  },
+  "DO_YOU_WANT_TO_SLAY_A_SNOWMAN": {
+    "earned": true,
+    "earned_time": 1734624765
+  },
+  "DRAX_ATTAX": {
+    "earned": true,
+    "earned_time": 1735056951
+  },
+  "DRINK_BOTTLED_WATER_WHILE_DROWNING": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "DUNGEON_HEIST": {
+    "earned": true,
+    "earned_time": 1687084202
+  },
+  "DYE_HARD": {
+    "earned": true,
+    "earned_time": 1700219001
+  },
+  "EXTRA_LIFE": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "EXTRA_SHINY": {
+    "earned": true,
+    "earned_time": 1686770298
+  },
+  "EYE_ON_YOU": {
+    "earned": true,
+    "earned_time": 1686667959
+  },
+  "FASHION_STATEMENT": {
+    "earned": true,
+    "earned_time": 1686720837
+  },
+  "FAST_AND_FISHIOUS": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "FEAR_THE_SUN": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "FIND_A_FAIRY": {
+    "earned": true,
+    "earned_time": 1686633574
+  },
+  "FISH_OUT_OF_WATER": {
+    "earned": true,
+    "earned_time": 1687032681
+  },
+  "FLY_A_KITE_ON_A_WINDY_DAY": {
+    "earned": true,
+    "earned_time": 1735505480
+  },
+  "FORTUNE_FAVORS_THE_BOULD": {
+    "earned": true,
+    "earned_time": 1772131244
+  },
+  "FOUND_GRAVEYARD": {
+    "earned": true,
+    "earned_time": 1686647572
+  },
+  "FREQUENT_FLYER": {
+    "earned": true,
+    "earned_time": 1735807481
+  },
+  "FUNKYTOWN": {
+    "earned": true,
+    "earned_time": 1734455401
+  },
+  "GAIN_TORCH_GODS_FAVOR": {
+    "earned": true,
+    "earned_time": 1686720837
+  },
+  "GELATIN_WORLD_TOUR": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "GET_ANKH_SHIELD": {
+    "earned": true,
+    "earned_time": 1735229676
+  },
+  "GET_A_LIFE": {
+    "earned": true,
+    "earned_time": 1687093715
+  },
+  "GET_CELL_PHONE": {
+    "earned": true,
+    "earned_time": 1735058653
+  },
+  "GET_GOLDEN_DELIGHT": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "GET_TERRASPARK_BOOTS": {
+    "earned": true,
+    "earned_time": 1734976257
+  },
+  "GET_ZENITH": {
+    "earned": true,
+    "earned_time": 1687132027
+  },
+  "GLORIOUS_GOLDEN_POLE": {
+    "earned": true,
+    "earned_time": 1735803634
+  },
+  "GOBLIN_PUNTER": {
+    "earned": true,
+    "earned_time": 1686670335
+  },
+  "GOING_OLDSCHOOL": {
+    "earned": true,
+    "earned_time": 1771617180
+  },
+  "GOOD_LITTLE_SLAVE": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "GO_LAVA_FISHING": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "GRAVE_MISTAKE": {
+    "earned": true,
+    "earned_time": 1776619111
+  },
+  "HEAD_IN_THE_CLOUDS": {
+    "earned": true,
+    "earned_time": 1686653019
+  },
+  "HEART_BREAKER": {
+    "earned": true,
+    "earned_time": 1686633311
+  },
+  "HEAVY_METAL": {
+    "earned": true,
+    "earned_time": 1686773259
+  },
+  "HOLD_ON_TIGHT": {
+    "earned": true,
+    "earned_time": 1686635038
+  },
+  "ICE_SCREAM": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "INTERDIMENSIONAL_RECYCLING": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "INTO_ORBIT": {
+    "earned": true,
+    "earned_time": 1687004427
+  },
+  "ITS_GETTING_HOT_IN_HERE": {
+    "earned": true,
+    "earned_time": 1686654987
+  },
+  "ITS_HARD": {
+    "earned": true,
+    "earned_time": 1686769709
+  },
+  "ITS_SHALING_OUTSIDE": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "IT_CAN_TALK": {
+    "earned": true,
+    "earned_time": 1735740929
+  },
+  "I_AM_LOOT": {
+    "earned": true,
+    "earned_time": 1686637643
+  },
+  "JEEPERS_CREEPERS": {
+    "earned": true,
+    "earned_time": 1686636191
+  },
+  "KILL_THE_SUN": {
+    "earned": true,
+    "earned_time": 1687095363
+  },
+  "LIHZAHRDIAN_IDOL": {
+    "earned": true,
+    "earned_time": 1687093950
+  },
+  "LIKE_A_BOSS": {
+    "earned": true,
+    "earned_time": 1686773920
+  },
+  "LUCKY_BREAK": {
+    "earned": true,
+    "earned_time": 1706272403
+  },
+  "MARATHON_MEDALIST": {
+    "earned": true,
+    "earned_time": 1686723468
+  },
+  "MASTERMIND": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "MATCHING_ATTIRE": {
+    "earned": true,
+    "earned_time": 1686653467
+  },
+  "MECHA_MAYHEM": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "MINER_FOR_FIRE": {
+    "earned": true,
+    "earned_time": 1686722949
+  },
+  "MINI_ME": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "MY_PEOPLE_NEED_ME": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "NEW_DIGS": {
+    "earned": true,
+    "earned_time": 1776279914
+  },
+  "NOT_THE_BEES": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "NO_HOBO": {
+    "earned": true,
+    "earned_time": 1686574344
+  },
+  "OBSESSIVE_DEVOTION": {
+    "earned": true,
+    "earned_time": 1687124534
+  },
+  "OBTAIN_HAMMER": {
+    "earned": true,
+    "earned_time": 1686573948
+  },
+  "ON_FLEEK": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "OOO_SHINY": {
+    "earned": true,
+    "earned_time": 1686574697
+  },
+  "ORGANIZED_CHAOS": {
+    "earned": true,
+    "earned_time": 1776341957
+  },
+  "PET_THE_PET": {
+    "earned": true,
+    "earned_time": 1686942258
+  },
+  "PHOTOSYNTHESIS": {
+    "earned": true,
+    "earned_time": 1687013351
+  },
+  "PLAY_ON_A_SPECIAL_SEED": {
+    "earned": true,
+    "earned_time": 1705858065
+  },
+  "PRETTY_IN_PINK": {
+    "earned": true,
+    "earned_time": 1686659498
+  },
+  "PRISMANCER": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "PURIFY_ENTIRE_WORLD": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "QUEEN_MACHINE": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "RAINBOWS_AND_UNICORNS": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "REAL_ESTATE_AGENT": {
+    "earned": true,
+    "earned_time": 1735047639
+  },
+  "ROBBING_THE_GRAVE": {
+    "earned": true,
+    "earned_time": 1686720837
+  },
+  "ROCK_BOTTOM": {
+    "earned": true,
+    "earned_time": 1686918940
+  },
+  "ROLLIN_IN_YOUR_GRAVE": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "SEA_YOU_LATER": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "SERVANT_IN_TRAINING": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "SICK_THROW": {
+    "earned": true,
+    "earned_time": 1687130446
+  },
+  "SLAYER_OF_WORLDS": {
+    "earned": true,
+    "earned_time": 1687127654
+  },
+  "SLIPPERY_SHINOBI": {
+    "earned": true,
+    "earned_time": 1686663284
+  },
+  "SMASHING_POPPET": {
+    "earned": true,
+    "earned_time": 1686655576
+  },
+  "SPICY_LICKS": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "STAR_DESTROYER": {
+    "earned": true,
+    "earned_time": 1687126577
+  },
+  "STAR_POWER": {
+    "earned": true,
+    "earned_time": 1686652737
+  },
+  "STICKY_SITUATION": {
+    "earned": true,
+    "earned_time": 1686671816
+  },
+  "STILL_HUNGRY": {
+    "earned": true,
+    "earned_time": 1686769689
+  },
+  "STING_OPERATION": {
+    "earned": true,
+    "earned_time": 1687035794
+  },
+  "SUPREME_HELPER_MINION": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "SWORD_OF_THE_HERO": {
+    "earned": true,
+    "earned_time": 1687133391
+  },
+  "TALK_TO_NPC_AT_MAX_HAPPINESS": {
+    "earned": true,
+    "earned_time": 1735509909
+  },
+  "TEMPLE_RAIDER": {
+    "earned": true,
+    "earned_time": 1687092387
+  },
+  "TERRARIST": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "THERE_ARE_SOME_WHO_CALL_HIM": {
+    "earned": true,
+    "earned_time": 1686832379
+  },
+  "THE_CAVALRY": {
+    "earned": true,
+    "earned_time": 1686667364
+  },
+  "THE_GREAT_SOUTHERN_PLANTKILL": {
+    "earned": true,
+    "earned_time": 1687040628
+  },
+  "THROWING_LINES": {
+    "earned": true,
+    "earned_time": 1687040300
+  },
+  "THROW_A_PARTY": {
+    "earned": true,
+    "earned_time": 1686765258
+  },
+  "TIL_DEATH": {
+    "earned": true,
+    "earned_time": 1686932493
+  },
+  "TIMBER": {
+    "earned": true,
+    "earned_time": 1686573488
+  },
+  "TIN_FOIL_HATTER": {
+    "earned": true,
+    "earned_time": 1735230311
+  },
+  "TOPPED_OFF": {
+    "earned": true,
+    "earned_time": 1686675507
+  },
+  "TO_INFINITY_AND_BEYOND": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TRAINING_DAY": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TRANSMUTE_ITEM": {
+    "earned": true,
+    "earned_time": 1686770107
+  },
+  "TRASH_COMPACTOR": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROUT_MONKEY": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TURN_GNOME_TO_STATUE": {
+    "earned": true,
+    "earned_time": 1771868327
+  },
+  "VEHICULAR_MANSLAUGHTER": {
+    "earned": true,
+    "earned_time": 1686644731
+  },
+  "WALK_THE_PLANK": {
+    "earned": true,
+    "earned_time": 1686941988
+  },
+  "WATCH_YOUR_STEP": {
+    "earned": true,
+    "earned_time": 1686639601
+  },
+  "WHERES_MY_HONEY": {
+    "earned": true,
+    "earned_time": 1687036078
+  },
+  "WORM_FODDER": {
+    "earned": true,
+    "earned_time": 1686673110
+  },
+  "YOU_AND_WHAT_ARMY": {
+    "earned": true,
+    "earned_time": 1735808446
+  },
+  "YOU_CAN_DO_IT": {
+    "earned": true,
+    "earned_time": 1686574397
+  }
+}
