@@ -1,0 +1,174 @@
+{
+  "ab_edge": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ab_end": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ach_bird": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ach_bird_brain": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ach_complete_beyond1": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ach_complete_planets": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ach_croc": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ach_dark_heart": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ach_edge_reality": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ach_feliformes": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ach_frog_friend": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ach_heart_iron": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ach_herpetologist": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ach_hit_hay": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ach_mammal_master": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ach_mammalogist": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ach_mollusc": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ach_nebulous": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ach_new_reality": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ach_ornithologist": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ach_regicide": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ach_reptile_research": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ach_rise_civ": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ach_second_earth": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ach_second_singularity": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ach_starry_night": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ach_stick_stone": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ach_stuck_middle": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ach_time_chamber": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ach_trex": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ach_wish_star": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ach_zodiac": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "achievement_beyond": {
+    "earned": true,
+    "earned_time": 1699997033
+  },
+  "achievement_dino_reset": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "achievement_dinosaur": {
+    "earned": true,
+    "earned_time": 1699997511
+  },
+  "achievement_first_human": {
+    "earned": true,
+    "earned_time": 1699998297
+  },
+  "achievement_first_life": {
+    "earned": true,
+    "earned_time": 1699997361
+  },
+  "achievement_first_tech": {
+    "earned": true,
+    "earned_time": 1699998022
+  },
+  "achievement_leave_ocean_floor": {
+    "earned": true,
+    "earned_time": 1699997449
+  },
+  "achievement_on_dry_land": {
+    "earned": true,
+    "earned_time": 1699997663
+  },
+  "achievement_shark_week": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "achievement_singularity": {
+    "earned": true,
+    "earned_time": 1700463791
+  },
+  "achievement_terraform": {
+    "earned": false,
+    "earned_time": 0
+  }
+}
