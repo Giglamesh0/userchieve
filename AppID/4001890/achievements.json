@@ -1,0 +1,126 @@
+{
+  "A01_FirstCreature": {
+    "earned": true,
+    "earned_time": 1792107130
+  },
+  "A02_Seagull": {
+    "earned": true,
+    "earned_time": 1790926967
+  },
+  "A03_Boss1": {
+    "earned": true,
+    "earned_time": 1792107130
+  },
+  "A04_Noob": {
+    "earned": true,
+    "earned_time": 1790929104
+  },
+  "A05_DripCreature": {
+    "earned": true,
+    "earned_time": 1790926262
+  },
+  "A06_FlyingBoat": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "A07_BoatUpgrade": {
+    "earned": true,
+    "earned_time": 1790930762
+  },
+  "A08_Boss2": {
+    "earned": true,
+    "earned_time": 1790930615
+  },
+  "A09_BurntCreature": {
+    "earned": true,
+    "earned_time": 1791381312
+  },
+  "A10_EatMiniBoss": {
+    "earned": true,
+    "earned_time": 1790935274
+  },
+  "A11_KillscoreMultiplier": {
+    "earned": true,
+    "earned_time": 1790930366
+  },
+  "A12_360Noscope": {
+    "earned": true,
+    "earned_time": 1790930005
+  },
+  "A13_Boss3": {
+    "earned": true,
+    "earned_time": 1791382188
+  },
+  "A14_GrillMaster": {
+    "earned": true,
+    "earned_time": 1790931575
+  },
+  "A15_SellWorth": {
+    "earned": true,
+    "earned_time": 1791548404
+  },
+  "A16_AllCreatures": {
+    "earned": true,
+    "earned_time": 1792057152
+  },
+  "A17_Roulette": {
+    "earned": true,
+    "earned_time": 1791385123
+  },
+  "A18_LegendarySkin": {
+    "earned": true,
+    "earned_time": 1790933472
+  },
+  "A19_AllAttachments": {
+    "earned": true,
+    "earned_time": 1790933265
+  },
+  "A20_Boss4": {
+    "earned": true,
+    "earned_time": 1791548093
+  },
+  "A21_Boss5": {
+    "earned": true,
+    "earned_time": 1791550518
+  },
+  "A22_SeagullDynamite": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "A23_AllDripCreatures": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "A24_MaxBoat": {
+    "earned": true,
+    "earned_time": 1791547125
+  },
+  "A25_FinishGame": {
+    "earned": true,
+    "earned_time": 1791550562
+  },
+  "A26_FastBoss": {
+    "earned": true,
+    "earned_time": 1791550645
+  },
+  "A27_Speedrunner": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "A28_Boss5MeleeKill": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "A29_FirstEuro": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "A30_EquipBow": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "A31_MoneyInABottle": {
+    "earned": false,
+    "earned_time": 0
+  }
+}
