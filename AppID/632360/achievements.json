@@ -1,0 +1,378 @@
+{
+  "ActivateChef": {
+    "earned": true,
+    "earned_time": 1738374628
+  },
+  "AttackSpeed": {
+    "earned": true,
+    "earned_time": 1736464356
+  },
+  "AutomationActivation": {
+    "earned": true,
+    "earned_time": 1738641221
+  },
+  "BeatArena": {
+    "earned": true,
+    "earned_time": 1737921354
+  },
+  "BurnToDeath": {
+    "earned": true,
+    "earned_time": 1738641228
+  },
+  "CaptainBuyMegaDrone": {
+    "earned": true,
+    "earned_time": 1738641153
+  },
+  "CaptainClearGameMonsoon": {
+    "earned": true,
+    "earned_time": 1738641177
+  },
+  "CaptainSupplyDropFinale": {
+    "earned": true,
+    "earned_time": 1738660226
+  },
+  "CaptainVisitSeveralStages": {
+    "earned": true,
+    "earned_time": 1738641151
+  },
+  "CarryLunarItems": {
+    "earned": true,
+    "earned_time": 1736639082
+  },
+  "ChargeTeleporterWhileNearDeath": {
+    "earned": true,
+    "earned_time": 1738641223
+  },
+  "CleanupDuty": {
+    "earned": true,
+    "earned_time": 1738641229
+  },
+  "CommandoClearGameMonsoon": {
+    "earned": true,
+    "earned_time": 1739960565
+  },
+  "CommandoFastFirstStageClear": {
+    "earned": true,
+    "earned_time": 1739960564
+  },
+  "CommandoKillOverloadingWorm": {
+    "earned": true,
+    "earned_time": 1739960564
+  },
+  "CommandoNonLunarEndurance": {
+    "earned": true,
+    "earned_time": 1739960565
+  },
+  "Complete20Stages": {
+    "earned": true,
+    "earned_time": 1738641222
+  },
+  "Complete30StagesCareer": {
+    "earned": true,
+    "earned_time": 1737905925
+  },
+  "CompleteMainEnding": {
+    "earned": true,
+    "earned_time": 1737905925
+  },
+  "CompleteMainEndingHard": {
+    "earned": true,
+    "earned_time": 1738641227
+  },
+  "CompleteMultiBossShrine": {
+    "earned": true,
+    "earned_time": 1738641228
+  },
+  "CompletePrismaticTrial": {
+    "earned": true,
+    "earned_time": 1738641213
+  },
+  "CompleteTeleporter": {
+    "earned": true,
+    "earned_time": 1736464095
+  },
+  "CompleteTeleporterWithoutInjury": {
+    "earned": true,
+    "earned_time": 1738641213
+  },
+  "CompleteThreeStages": {
+    "earned": true,
+    "earned_time": 1736639807
+  },
+  "CompleteThreeStagesWithoutHealing": {
+    "earned": true,
+    "earned_time": 1738178644
+  },
+  "CompleteUnknownEnding": {
+    "earned": true,
+    "earned_time": 1738093295
+  },
+  "CompleteVoidEnding": {
+    "earned": true,
+    "earned_time": 1737922198
+  },
+  "CrocoClearGameMonsoon": {
+    "earned": true,
+    "earned_time": 1740766699
+  },
+  "CrocoKillScavenger": {
+    "earned": true,
+    "earned_time": 1740766709
+  },
+  "CrocoKillWeakEnemiesMilestone": {
+    "earned": true,
+    "earned_time": 1740766710
+  },
+  "CrocoTotalInfectionsMilestone": {
+    "earned": true,
+    "earned_time": 1740766710
+  },
+  "DefeatFalseSon": {
+    "earned": true,
+    "earned_time": 1736644885
+  },
+  "DefeatSuperRoboBallBoss": {
+    "earned": true,
+    "earned_time": 1736640107
+  },
+  "Die20Times": {
+    "earned": true,
+    "earned_time": 1736642611
+  },
+  "Die5Times": {
+    "earned": true,
+    "earned_time": 1736638193
+  },
+  "Discover10UniqueTier1": {
+    "earned": true,
+    "earned_time": 1736635455
+  },
+  "Discover5Equipment": {
+    "earned": true,
+    "earned_time": 1736641594
+  },
+  "EngiArmy": {
+    "earned": true,
+    "earned_time": 1739960520
+  },
+  "EngiClearGameMonsoon": {
+    "earned": true,
+    "earned_time": 1739960521
+  },
+  "EngiClearTeleporterWithZeroMonsters": {
+    "earned": true,
+    "earned_time": 1739960520
+  },
+  "EngiKillBossQuick": {
+    "earned": true,
+    "earned_time": 1739960519
+  },
+  "FailShrineChance": {
+    "earned": true,
+    "earned_time": 1736639674
+  },
+  "FindDevilAltar": {
+    "earned": true,
+    "earned_time": 1738641225
+  },
+  "FindTimedChest": {
+    "earned": true,
+    "earned_time": 1738247878
+  },
+  "FindUniqueNewtStatues": {
+    "earned": true,
+    "earned_time": 1738641223
+  },
+  "FreeMage": {
+    "earned": true,
+    "earned_time": 1737905925
+  },
+  "HardEliteBossKill": {
+    "earned": true,
+    "earned_time": 1738641222
+  },
+  "HardHitter": {
+    "earned": true,
+    "earned_time": 1736642259
+  },
+  "HuntressAllGlaiveBouncesKill": {
+    "earned": true,
+    "earned_time": 1738641111
+  },
+  "HuntressClearGameMonsoon": {
+    "earned": true,
+    "earned_time": 1738641108
+  },
+  "HuntressCollectCrowbars": {
+    "earned": true,
+    "earned_time": 1738641111
+  },
+  "HuntressMaintainFullHealthOnFrozenWall": {
+    "earned": true,
+    "earned_time": 1736643410
+  },
+  "KillBossQuantityInRun": {
+    "earned": true,
+    "earned_time": 1737155588
+  },
+  "KillBossQuick": {
+    "earned": true,
+    "earned_time": 1736639274
+  },
+  "KillElementalLemurians": {
+    "earned": true,
+    "earned_time": 1738641214
+  },
+  "KillEliteMonster": {
+    "earned": true,
+    "earned_time": 1736463493
+  },
+  "KillElitesMilestone": {
+    "earned": true,
+    "earned_time": 1737916397
+  },
+  "KillGoldTitanInOneCycle": {
+    "earned": true,
+    "earned_time": 1738065225
+  },
+  "KillTotalEnemies": {
+    "earned": true,
+    "earned_time": 1737905925
+  },
+  "LoaderBigSlam": {
+    "earned": true,
+    "earned_time": 1737914137
+  },
+  "LoaderClearGameMonsoon": {
+    "earned": true,
+    "earned_time": 1739960946
+  },
+  "LoaderKillLoaders": {
+    "earned": true,
+    "earned_time": 1738251103
+  },
+  "LoaderSpeedRun": {
+    "earned": true,
+    "earned_time": 1738251730
+  },
+  "LogCollector": {
+    "earned": true,
+    "earned_time": 1737905925
+  },
+  "LoopOnce": {
+    "earned": true,
+    "earned_time": 1736641259
+  },
+  "MageAirborneMultiKill": {
+    "earned": true,
+    "earned_time": 1738640967
+  },
+  "MageClearGameMonsoon": {
+    "earned": true,
+    "earned_time": 1738640968
+  },
+  "MageFastBoss": {
+    "earned": true,
+    "earned_time": 1738640967
+  },
+  "MageMultiKill": {
+    "earned": true,
+    "earned_time": 1738640966
+  },
+  "MajorMultikill": {
+    "earned": true,
+    "earned_time": 1736641708
+  },
+  "MaxHealingShrine": {
+    "earned": true,
+    "earned_time": 1737905925
+  },
+  "MercClearGameMonsoon": {
+    "earned": true,
+    "earned_time": 1738640751
+  },
+  "MercCompleteTrialWithFullHealth": {
+    "earned": true,
+    "earned_time": 1738640751
+  },
+  "MercDontTouchGround": {
+    "earned": true,
+    "earned_time": 1738267079
+  },
+  "MercXSkillsInYSeconds": {
+    "earned": true,
+    "earned_time": 1738148889
+  },
+  "MoveSpeed": {
+    "earned": true,
+    "earned_time": 1738248393
+  },
+  "MultiCombatShrine": {
+    "earned": true,
+    "earned_time": 1738641217
+  },
+  "NeverBackDown": {
+    "earned": true,
+    "earned_time": 1738641227
+  },
+  "ObtainArtifactCommand": {
+    "earned": true,
+    "earned_time": 1738249525
+  },
+  "ObtainArtifactEliteOnly": {
+    "earned": true,
+    "earned_time": 1736641229
+  },
+  "ObtainArtifactSacrifice": {
+    "earned": true,
+    "earned_time": 1738257645
+  },
+  "ObtainArtifactShadowClone": {
+    "earned": true,
+    "earned_time": 1738251250
+  },
+  "ObtainArtifactSwarms": {
+    "earned": true,
+    "earned_time": 1738711082
+  },
+  "RepeatFirstTeleporter": {
+    "earned": true,
+    "earned_time": 1736642911
+  },
+  "RepeatedlyDuplicateItems": {
+    "earned": true,
+    "earned_time": 1738641205
+  },
+  "RescueTreebot": {
+    "earned": true,
+    "earned_time": 1738640786
+  },
+  "StayAlive1": {
+    "earned": true,
+    "earned_time": 1736640414
+  },
+  "SuicideHermitCrabs": {
+    "earned": true,
+    "earned_time": 1738641226
+  },
+  "TotalDronesRepaired": {
+    "earned": true,
+    "earned_time": 1738062928
+  },
+  "TotalMoneyCollected": {
+    "earned": true,
+    "earned_time": 1736641878
+  },
+  "UnlockFalseSon": {
+    "earned": true,
+    "earned_time": 1738182825
+  },
+  "UseThreePortals": {
+    "earned": true,
+    "earned_time": 1737920288
+  },
+  "VoidSurvivorClearGameMonsoon": {
+    "earned": true,
+    "earned_time": 1738660151
+  }
+}
