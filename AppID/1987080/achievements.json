@@ -1,0 +1,50 @@
+{
+  "ACH_ESCAPE_BACKROOMS": {
+    "earned": true,
+    "earned_time": 1736982304
+  },
+  "ACH_LEVEL_1": {
+    "earned": true,
+    "earned_time": 1736648138
+  },
+  "ACH_LEVEL_2": {
+    "earned": true,
+    "earned_time": 1736654757
+  },
+  "ACH_LEVEL_3": {
+    "earned": true,
+    "earned_time": 1736982163
+  },
+  "ACH_LEVEL_4": {
+    "earned": true,
+    "earned_time": 1736899247
+  },
+  "ACH_SEWER_LEVEL": {
+    "earned": true,
+    "earned_time": 1737227523
+  },
+  "BACT_VICTIM": {
+    "earned": true,
+    "earned_time": 1736650162
+  },
+  "CLUMPS_VICTIM": {
+    "earned": true,
+    "earned_time": 1736980012
+  },
+  "HOUND_VICTIM": {
+    "earned": true,
+    "earned_time": 1736653384
+  },
+  "PARTYGOER_VICTIM": {
+    "earned": true,
+    "earned_time": 1736900434
+  },
+  "SKINSTEALER_VICTIM": {
+    "earned": true,
+    "earned_time": 1736654975
+  },
+  "SMILER_VICTIM": {
+    "earned": true,
+    "earned_time": 1736648679
+  }
+}
