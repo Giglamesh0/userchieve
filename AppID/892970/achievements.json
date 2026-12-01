@@ -1,0 +1,214 @@
+{
+  "AllBosses": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "AllBossesHard": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "AllBossesNormal": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "AllBuildPieces": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "AllFoodCooked": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "AllFoodEaten": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "AllItemCraft": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "AllMiniBosses": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "AllWeaponCraft": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "Arrived": {
+    "earned": true,
+    "earned_time": 1791377254
+  },
+  "BigFish": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "Boss1Eikthyr": {
+    "earned": true,
+    "earned_time": 1791377254
+  },
+  "Boss2Elder": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "Boss3Bonemass": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "Boss4Moder": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "Boss5Yagluth": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "Boss6Queen": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "Boss7Fader": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "Boss8FrozenKing": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "BuildDyrnwyn": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "BuildHigh": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "BuildHighWorld": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "BuildHouse": {
+    "earned": true,
+    "earned_time": 1793468168
+  },
+  "BuildVillage": {
+    "earned": true,
+    "earned_time": 1793468168
+  },
+  "ChildOfOdin": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "DeathByAllTypes": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "DeathByObliterator": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "DeathByTree": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "DeathByTreeAll": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ExploreNSEW": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ExploreNSEWNoMap": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "FindAllTrophies": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "FirstDeath": {
+    "earned": true,
+    "earned_time": 1791377254
+  },
+  "GrindBuild": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "GrindComfort": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "GrindCook": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "GrindDays": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "GrindEat": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "GrindFish": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "GrindForager": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "GrindHarvest": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "GrindHoney": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "GrindLeviathan": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "GrindSail": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "GrindSailHelm": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "GrindTreasure": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "GrindTrees": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "KillAllCreatures": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "KillAllCreaturesHard": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "KingsQueens": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "MultiplayerBoss": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "SailEdge": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "SoloBoss": {
+    "earned": true,
+    "earned_time": 1791377254
+  }
+}
