@@ -1,0 +1,142 @@
+{
+  "ACOMPLISHMENT": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "BAD_GUY": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "BANANA_FIGHT": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "BANANA_GO_BRRRRRR": {
+    "earned": true,
+    "earned_time": 1690498741
+  },
+  "BANANA_GUN": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "BECOME_DEV": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "BEING_EXPERT": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "BLOODDTHIRSTY": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "CANT_PLAY_UNTIL_RESIDUAL_BLOOD": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "CRAZY_UPGRADE": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ELECTRIC_EEL": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "EXPLOSIVE_ENTRANCE": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "FIRST_KILL": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "GRAPPLE_KILLER": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "GUN_GAME": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "HEAD_SHOT": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "HUNDRED_SNIPER_SHOT": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "IM_PRO": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "I_AM_A_NOOB": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "I_AM_A_ROCK": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "I_AM_GOOT_AT_GRAPPLING": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "I_LOVE_BANANA": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "JACK": {
+    "earned": true,
+    "earned_time": 1690500408
+  },
+  "MMM_SODA": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "RED_LIGHT_GREEN_LIGHT": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "RIFLE_MAN": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "SKY_EYE": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "SUCK_MY_BANANA": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "SUNNY_DAY": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "THE_ULTIMATE_OLD_SKIN": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "THIS_IS_A_BETRAY": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "THUNDER_KING": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "WELCOME_TO_BANANA": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "WORLD_TRAVEL": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ZOMBIE_SLAYER": {
+    "earned": false,
+    "earned_time": 0
+  }
+}
