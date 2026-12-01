@@ -1,0 +1,46 @@
+{
+  "EnteredHellFirstTime": {
+    "earned": true,
+    "earned_time": 1740395216
+  },
+  "FoundChickensAll": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "FoundChickensHalf": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "KillGodOnSunday": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "KilledGod": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "KilledMaggy": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "KilledPorkchop": {
+    "earned": true,
+    "earned_time": 1740572185
+  },
+  "KilledSatan": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "KilledTit": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "MadePentagram": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "UnlockedAllBloodVials": {
+    "earned": false,
+    "earned_time": 0
+  }
+}
