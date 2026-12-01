@@ -1,0 +1,102 @@
+{
+  "ACH_COPPER_01_F": {
+    "earned": true,
+    "earned_time": 1753850668
+  },
+  "ACH_COPPER_03_F": {
+    "earned": true,
+    "earned_time": 1755031970
+  },
+  "ACH_COPPER_04_F": {
+    "earned": true,
+    "earned_time": 1753589240
+  },
+  "ACH_COPPER_10_F": {
+    "earned": true,
+    "earned_time": 1753589240
+  },
+  "ACH_COPPER_13_F": {
+    "earned": true,
+    "earned_time": 1753589240
+  },
+  "ACH_COPPER_16_F": {
+    "earned": true,
+    "earned_time": 1753850668
+  },
+  "ACH_COPPER_17_F": {
+    "earned": true,
+    "earned_time": 1753675649
+  },
+  "ACH_COPPER_22_F": {
+    "earned": true,
+    "earned_time": 1754496558
+  },
+  "ACH_COPPER_23_F": {
+    "earned": true,
+    "earned_time": 1754797472
+  },
+  "ACH_COPPER_24_F": {
+    "earned": true,
+    "earned_time": 1755031970
+  },
+  "ACH_COPPER_25_F": {
+    "earned": true,
+    "earned_time": 1753675649
+  },
+  "ACH_COPPER_34_F": {
+    "earned": true,
+    "earned_time": 1755031970
+  },
+  "ACH_SILVER_07_F": {
+    "earned": true,
+    "earned_time": 1754051329
+  },
+  "ACH_SILVER_08_F": {
+    "earned": true,
+    "earned_time": 1755031970
+  },
+  "ACH_SILVER_09_F": {
+    "earned": true,
+    "earned_time": 1754797472
+  },
+  "ACH_SILVER_11_F": {
+    "earned": true,
+    "earned_time": 1755031970
+  },
+  "ach_copper_02_f": {
+    "earned": true,
+    "earned_time": 1754558547
+  },
+  "ach_copper_14_f": {
+    "earned": true,
+    "earned_time": 1753846861
+  },
+  "ach_copper_15_f": {
+    "earned": true,
+    "earned_time": 1754051329
+  },
+  "ach_copper_18_f": {
+    "earned": true,
+    "earned_time": 1754691694
+  },
+  "ach_copper_19_f": {
+    "earned": true,
+    "earned_time": 1754691694
+  },
+  "ach_copper_20_f": {
+    "earned": true,
+    "earned_time": 1754691694
+  },
+  "ach_copper_21_f": {
+    "earned": true,
+    "earned_time": 1754558547
+  },
+  "ach_silver_10_f": {
+    "earned": true,
+    "earned_time": 1754558547
+  },
+  "ach_silver_14_f": {
+    "earned": true,
+    "earned_time": 1754691694
+  }
+}
