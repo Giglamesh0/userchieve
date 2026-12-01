@@ -1,0 +1,202 @@
+{
+  "AllFeats": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "Axe": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "BigSpender": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "BikeHopper": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "BoneKeeper": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "BonePincher": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "Bonestone": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "BoomerangKnife": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "BusterBat": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ChargeLantern": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ChemicalClackers": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ComboCapacitor": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "Daggers": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "DodgingPendulum": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "FirstPurchase": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "Fishing": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "FogThrower": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "FullyEquipped": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "Hammer": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "HauntedUrn": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "HollowinAgain": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "JouleSyringe": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "JumpChallenge": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "LeashedPhantom": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "Lopsided": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "Masochist": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "Miniboss": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "Minigame": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "MistShift": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ModifierHard": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ModifierWeird": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "NegPerc": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "Parasol": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "Pawned": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "PlasmaJug": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "PuppetDance": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "RocketShield": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "RoundTrip": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "Shield": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ShockFlint": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "SillyHub": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "SkippinStone": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "SpeedRun": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ThorneBeater": {
+    "earned": true,
+    "earned_time": 1795034542
+  },
+  "TowerFixer": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "UnderLabless": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "Unscathed": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "Victory": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "WarpPortal": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "Whip": {
+    "earned": false,
+    "earned_time": 0
+  }
+}
